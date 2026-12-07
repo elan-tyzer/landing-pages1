@@ -1,0 +1,72 @@
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.service-card {
+  background: white;
+  border: 1px solid #eaede7;
+  border-radius: 9px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(30, 60, 40, 0.08);
+}
+
+.service-icon {
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #e8efe5, #dbe7d5);
+  color: #24583d;
+  font-family: Georgia, serif;
+  font-size: 52px;
+  font-weight: 700;
+}
+
+.service-info {
+  padding: 20px;
+}
+
+.service-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.service-top .product-label {
+  position: static;
+  padding: 6px 9px;
+  white-space: nowrap;
+}
+
+.service-info h3 {
+  color: #303b32;
+  font-size: 15px;
+  margin: 12px 0 8px;
+  font-weight: 600;
+}
+
+.service-location {
+  color: #7b8579;
+  font-size: 11px;
+  margin-top: 7px;
+}
+
+@media (max-width: 900px) {
+  .service-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+}

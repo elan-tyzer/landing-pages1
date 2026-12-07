@@ -1,0 +1,157 @@
+.about-hero {
+  min-height: 420px;
+  margin: 0 2%;
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(105deg, rgba(24, 61, 43, 0.96), rgba(36, 88, 61, 0.78)),
+    #24583d;
+  color: white;
+  padding: 65px 8%;
+}
+
+.about-hero-content {
+  max-width: 680px;
+  position: relative;
+  z-index: 2;
+}
+
+.about-hero h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(38px, 5vw, 58px);
+  line-height: 1.15;
+  font-weight: 500;
+  margin: 20px 0;
+}
+
+.about-hero h1 span {
+  color: #d7b982;
+}
+
+.about-hero p {
+  max-width: 610px;
+  color: #e5e9e3;
+  line-height: 1.9;
+  font-size: 14px;
+}
+
+.about-hero-mark {
+  position: absolute;
+  right: 7%;
+  bottom: -75px;
+  color: rgba(215, 185, 130, 0.12);
+  font-size: 260px;
+  line-height: 1;
+}
+
+.about-section,
+.how-section {
+  max-width: 1200px;
+  width: 90%;
+  margin: auto;
+  padding: 80px 0;
+}
+
+.about-layout {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 70px;
+  align-items: start;
+  margin-bottom: 55px;
+}
+
+.about-heading h2,
+.how-section h2 {
+  font-family: Georgia, serif;
+  color: #24583d;
+  font-size: clamp(28px, 4vw, 40px);
+  font-weight: 500;
+  margin-top: 15px;
+  line-height: 1.25;
+}
+
+.about-copy p {
+  color: #657064;
+  line-height: 1.9;
+  font-size: 14px;
+  margin-bottom: 18px;
+}
+
+.value-grid,
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.value-card,
+.step-card {
+  background: white;
+  border: 1px solid #e6e9e2;
+  border-radius: 9px;
+  padding: 28px;
+}
+
+.value-number {
+  color: #81966f;
+  font-family: Georgia, serif;
+  font-size: 32px;
+}
+
+.value-card h3,
+.step-card h3 {
+  color: #24583d;
+  font-size: 16px;
+  margin: 18px 0 10px;
+}
+
+.value-card p,
+.step-card p {
+  color: #657064;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.how-section {
+  padding-top: 20px;
+}
+
+.how-section .section-heading {
+  margin-bottom: 30px;
+}
+
+.step-icon {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #24583d;
+  color: #d7b982;
+  font-family: Georgia, serif;
+  font-weight: 700;
+}
+
+@media (max-width: 800px) {
+  .about-layout,
+  .value-grid,
+  .steps-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-layout {
+    gap: 25px;
+  }
+
+  .about-hero {
+    min-height: 380px;
+  }
+
+  .about-hero-mark {
+    font-size: 180px;
+  }
+}
